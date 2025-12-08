@@ -69,7 +69,12 @@ export function apdetTodo(dbarr){
     if(chm == 1){
         obj.messeg = input("enter your messig")
     }
-
-
-
 }
+
+// console.log(createTodo())
+// insertTodb(dbarr,createTodo())
+// console.log(createTodo())
+// insertTodb(dbarr,createTodo())
+// apdetTodo(dbarr)
+// console.log(dbarr)
+
